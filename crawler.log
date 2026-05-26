@@ -1,0 +1,995 @@
+nohup: ignoring input
+2026-05-14 20:15:22,525 [INFO] Database initialised at index.db
+2026-05-14 20:19:06,452 [INFO] Frontier loaded 100000 URLs from DB.
+2026-05-14 20:19:06,473 [INFO] Resuming crawl from existing frontier.
+2026-05-14 20:33:04,071 [INFO] [worker-14] crawled=500 queue=135915 skipped=111
+2026-05-14 20:43:01,714 [INFO] [worker-5] crawled=1000 queue=182973 skipped=186
+2026-05-14 20:49:23,873 [INFO] [worker-18] crawled=1500 queue=215884 skipped=309
+2026-05-14 20:54:33,707 [INFO] [worker-1] crawled=2000 queue=249044 skipped=391
+2026-05-14 20:59:43,475 [INFO] [worker-4] crawled=2500 queue=277208 skipped=490
+2026-05-14 21:05:05,109 [INFO] [worker-19] crawled=3000 queue=305492 skipped=563
+2026-05-14 21:10:03,243 [INFO] [worker-6] crawled=3500 queue=333094 skipped=618
+2026-05-14 21:15:40,312 [INFO] [worker-3] crawled=4000 queue=368488 skipped=688
+2026-05-14 21:19:48,539 [INFO] [worker-9] crawled=4500 queue=394889 skipped=726
+2026-05-14 21:25:10,281 [INFO] [worker-14] crawled=5000 queue=427012 skipped=831
+2026-05-14 21:30:23,730 [INFO] [worker-3] crawled=5500 queue=453282 skipped=891
+2026-05-14 21:34:34,961 [INFO] [worker-16] crawled=6000 queue=478643 skipped=990
+2026-05-14 21:39:37,620 [INFO] [worker-4] crawled=6500 queue=513933 skipped=1737
+2026-05-14 21:45:41,007 [INFO] [worker-2] crawled=7000 queue=557113 skipped=1815
+2026-05-14 21:50:59,339 [INFO] [worker-1] crawled=7500 queue=595804 skipped=1855
+2026-05-14 21:57:00,769 [INFO] [worker-17] crawled=8000 queue=625804 skipped=1927
+2026-05-14 22:02:32,646 [INFO] [worker-3] crawled=8500 queue=667124 skipped=1998
+2026-05-14 22:06:58,623 [INFO] [worker-11] crawled=9000 queue=704590 skipped=2043
+2026-05-14 22:13:04,958 [INFO] [worker-10] crawled=9500 queue=729152 skipped=2107
+2026-05-14 22:18:43,729 [INFO] [worker-2] crawled=10000 queue=758426 skipped=2179
+2026-05-14 22:24:10,330 [INFO] [worker-8] crawled=10500 queue=785477 skipped=2278
+2026-05-14 22:29:52,194 [INFO] [worker-12] crawled=11000 queue=824894 skipped=2366
+2026-05-14 22:34:56,447 [INFO] [worker-17] crawled=11500 queue=858888 skipped=2438
+2026-05-14 22:38:03,516 [INFO] [worker-7] crawled=12000 queue=881001 skipped=2506
+2026-05-14 22:40:43,947 [INFO] [worker-4] crawled=12500 queue=903232 skipped=2556
+2026-05-14 22:48:27,768 [INFO] [worker-12] crawled=13000 queue=945484 skipped=2637
+2026-05-14 22:53:28,262 [INFO] [worker-0] crawled=13500 queue=983322 skipped=2719
+2026-05-14 22:58:32,443 [INFO] [worker-2] crawled=14000 queue=1012253 skipped=2762
+2026-05-14 23:04:06,646 [INFO] [worker-3] crawled=14500 queue=1047432 skipped=2825
+2026-05-14 23:09:15,931 [INFO] [worker-1] crawled=15000 queue=1075698 skipped=2880
+2026-05-14 23:16:02,744 [INFO] [worker-13] crawled=15500 queue=1100837 skipped=2994
+2026-05-14 23:24:04,530 [INFO] [worker-1] crawled=16000 queue=1120971 skipped=3024
+2026-05-14 23:30:55,892 [INFO] [worker-11] crawled=16500 queue=1145523 skipped=3817
+2026-05-14 23:37:18,487 [INFO] [worker-2] crawled=17000 queue=1169329 skipped=3895
+2026-05-14 23:48:20,045 [INFO] [worker-14] crawled=17500 queue=1213210 skipped=4058
+2026-05-14 23:56:20,567 [INFO] [worker-15] crawled=18000 queue=1233701 skipped=4139
+2026-05-15 00:03:44,035 [INFO] [worker-18] crawled=18500 queue=1248277 skipped=4194
+2026-05-15 00:09:39,716 [INFO] [worker-18] crawled=19000 queue=1262187 skipped=4345
+2026-05-15 00:17:49,625 [INFO] [worker-1] crawled=19500 queue=1284952 skipped=4459
+2026-05-15 00:22:27,946 [INFO] [worker-7] crawled=20000 queue=1308468 skipped=5294
+2026-05-15 00:30:38,851 [INFO] [worker-3] crawled=20500 queue=1325601 skipped=5413
+2026-05-15 00:38:36,930 [INFO] [worker-4] crawled=21000 queue=1341452 skipped=6137
+2026-05-15 00:42:51,965 [INFO] [worker-3] crawled=21500 queue=1354635 skipped=6445
+2026-05-15 00:46:59,987 [INFO] [worker-10] crawled=22000 queue=1365113 skipped=6952
+2026-05-15 00:50:03,289 [INFO] [worker-12] crawled=22500 queue=1370971 skipped=7624
+2026-05-15 00:53:34,049 [INFO] [worker-9] crawled=23000 queue=1379898 skipped=8256
+2026-05-15 01:01:09,407 [INFO] [worker-1] crawled=23500 queue=1401929 skipped=8375
+2026-05-15 01:09:58,466 [INFO] [worker-11] crawled=24000 queue=1473864 skipped=8481
+2026-05-15 01:20:01,308 [INFO] [worker-17] crawled=24500 queue=1529637 skipped=8545
+2026-05-15 01:27:13,075 [INFO] [worker-3] crawled=25000 queue=1560590 skipped=8840
+2026-05-15 01:35:26,929 [INFO] [worker-19] crawled=25500 queue=1608426 skipped=9048
+2026-05-15 01:42:37,019 [INFO] [worker-5] crawled=26000 queue=1655161 skipped=9328
+2026-05-15 01:51:20,029 [INFO] [worker-4] crawled=26500 queue=1728695 skipped=9383
+2026-05-15 02:00:00,960 [INFO] [worker-6] crawled=27000 queue=1765320 skipped=9478
+2026-05-15 02:07:51,635 [INFO] [worker-1] crawled=27500 queue=1793443 skipped=9580
+2026-05-15 02:20:14,169 [INFO] [worker-9] crawled=28000 queue=1843362 skipped=9695
+2026-05-15 02:39:52,655 [INFO] [worker-3] crawled=28500 queue=1954054 skipped=9707
+2026-05-15 02:53:55,528 [INFO] [worker-4] crawled=29000 queue=2023625 skipped=9750
+2026-05-15 03:06:15,604 [INFO] [worker-8] crawled=29500 queue=2079607 skipped=9762
+2026-05-15 03:21:37,713 [INFO] [worker-3] crawled=30000 queue=2179322 skipped=9811
+2026-05-15 03:39:21,024 [INFO] [worker-7] crawled=30500 queue=2290150 skipped=9823
+2026-05-15 03:54:42,178 [INFO] [worker-4] crawled=31000 queue=2374076 skipped=9869
+2026-05-15 04:07:14,449 [INFO] [worker-6] crawled=31500 queue=2427075 skipped=9964
+2026-05-15 04:18:25,453 [INFO] [worker-10] crawled=32000 queue=2465728 skipped=10036
+2026-05-15 04:32:29,668 [INFO] [worker-6] crawled=32500 queue=2557608 skipped=10181
+2026-05-15 04:44:01,483 [INFO] [worker-5] crawled=33000 queue=2642551 skipped=11872
+2026-05-15 04:56:27,815 [INFO] [worker-15] crawled=33500 queue=2698469 skipped=11975
+2026-05-15 05:11:20,762 [INFO] [worker-19] crawled=34000 queue=2769406 skipped=12028
+2026-05-15 05:24:18,018 [INFO] [worker-19] crawled=34500 queue=2830397 skipped=12167
+2026-05-15 05:34:54,844 [INFO] [worker-8] crawled=35000 queue=2881713 skipped=12281
+2026-05-15 05:49:23,375 [INFO] [worker-5] crawled=35500 queue=2945784 skipped=12308
+2026-05-15 05:59:39,369 [INFO] [worker-19] crawled=36000 queue=2990903 skipped=12464
+2026-05-15 06:10:20,761 [INFO] [worker-18] crawled=36500 queue=3034230 skipped=12754
+/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/crawler.py:100: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/crawler.py:86: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+2026-05-15 06:18:08,658 [INFO] [worker-18] crawled=37000 queue=3078391 skipped=12890
+2026-05-15 06:36:02,322 [INFO] [worker-0] crawled=37500 queue=3181301 skipped=13017
+2026-05-15 06:48:01,224 [INFO] [worker-9] crawled=38000 queue=3214919 skipped=13162
+2026-05-15 06:58:59,767 [INFO] [worker-2] crawled=38500 queue=3253945 skipped=13259
+2026-05-15 07:10:04,772 [INFO] [worker-2] crawled=39000 queue=3284879 skipped=13365
+2026-05-15 07:22:29,180 [INFO] [worker-2] crawled=39500 queue=3328379 skipped=13422
+2026-05-15 07:33:51,115 [INFO] [worker-19] crawled=40000 queue=3362707 skipped=13463
+2026-05-15 07:47:01,504 [INFO] [worker-0] crawled=40500 queue=3419397 skipped=13494
+2026-05-15 08:00:19,654 [INFO] [worker-0] crawled=41000 queue=3475077 skipped=13511
+2026-05-15 08:13:22,765 [INFO] [worker-0] crawled=41500 queue=3531976 skipped=13537
+2026-05-15 08:25:38,809 [INFO] [worker-13] crawled=42000 queue=3581997 skipped=13584
+2026-05-15 08:39:27,539 [INFO] [worker-6] crawled=42500 queue=3643684 skipped=13611
+2026-05-15 08:53:59,814 [INFO] [worker-0] crawled=43000 queue=3705297 skipped=13626
+2026-05-15 09:06:11,513 [INFO] [worker-2] crawled=43500 queue=3750298 skipped=13651
+2026-05-15 09:18:25,912 [INFO] [worker-10] crawled=44000 queue=3811036 skipped=13718
+2026-05-15 09:27:15,499 [INFO] [worker-14] crawled=44500 queue=3822165 skipped=13755
+2026-05-15 09:35:53,981 [INFO] [worker-14] crawled=45000 queue=3829389 skipped=13777
+2026-05-15 09:44:30,816 [INFO] [worker-10] crawled=45500 queue=3836483 skipped=13797
+2026-05-15 09:53:05,762 [INFO] [worker-12] crawled=46000 queue=3843329 skipped=13811
+2026-05-15 10:00:45,073 [INFO] [worker-0] crawled=46500 queue=3860052 skipped=13921
+2026-05-15 10:07:01,812 [INFO] [worker-5] crawled=47000 queue=3880387 skipped=14117
+2026-05-15 10:14:24,484 [INFO] [worker-2] crawled=47500 queue=3893554 skipped=14215
+2026-05-15 10:23:23,598 [INFO] [worker-13] crawled=48000 queue=3909552 skipped=14278
+2026-05-15 10:32:13,939 [INFO] [worker-8] crawled=48500 queue=3941342 skipped=14346
+2026-05-15 10:41:20,462 [INFO] [worker-16] crawled=49000 queue=3981888 skipped=14408
+2026-05-15 10:50:33,578 [INFO] [worker-17] crawled=49500 queue=4020579 skipped=14463
+2026-05-15 11:00:59,617 [INFO] [worker-3] crawled=50000 queue=4060136 skipped=14649
+2026-05-15 11:12:02,770 [INFO] [worker-3] crawled=50500 queue=4091047 skipped=14893
+2026-05-15 11:23:38,241 [INFO] [worker-9] crawled=51000 queue=4125696 skipped=15120
+2026-05-15 11:35:35,330 [INFO] [worker-12] crawled=51500 queue=4169359 skipped=15565
+2026-05-15 11:53:39,123 [INFO] [worker-19] crawled=52000 queue=4263434 skipped=15659
+2026-05-15 12:03:23,304 [INFO] [worker-18] crawled=52500 queue=4296440 skipped=16261
+2026-05-15 12:10:26,275 [INFO] [worker-6] crawled=53000 queue=4330878 skipped=16362
+2026-05-15 12:17:24,410 [INFO] [worker-11] crawled=53500 queue=4365401 skipped=16487
+2026-05-15 12:26:56,241 [INFO] [worker-10] crawled=54000 queue=4381935 skipped=16576
+2026-05-15 12:39:23,140 [INFO] [worker-7] crawled=54500 queue=4425947 skipped=16945
+2026-05-15 12:46:04,786 [INFO] [worker-8] crawled=55000 queue=4452541 skipped=17258
+2026-05-15 12:58:05,727 [INFO] [worker-4] crawled=55500 queue=4483903 skipped=17268
+2026-05-15 13:10:11,860 [INFO] [worker-12] crawled=56000 queue=4520467 skipped=17284
+2026-05-15 13:18:23,660 [INFO] [worker-6] crawled=56500 queue=4538521 skipped=17321
+2026-05-15 13:26:37,741 [INFO] [worker-1] crawled=57000 queue=4554934 skipped=17437
+2026-05-15 13:32:30,492 [INFO] [worker-6] crawled=57500 queue=4575387 skipped=18489
+2026-05-15 13:36:20,882 [INFO] [worker-5] crawled=58000 queue=4582305 skipped=18612
+2026-05-15 13:45:56,720 [INFO] [worker-9] crawled=58500 queue=4640684 skipped=19085
+2026-05-15 13:53:58,349 [INFO] [worker-16] crawled=59000 queue=4666439 skipped=19300
+2026-05-15 14:04:31,490 [INFO] [worker-4] crawled=59500 queue=4719050 skipped=19389
+2026-05-15 14:16:28,776 [INFO] [worker-3] crawled=60000 queue=4783384 skipped=19409
+2026-05-15 14:28:52,311 [INFO] [worker-11] crawled=60500 queue=4842852 skipped=19410
+2026-05-15 14:41:00,175 [INFO] [worker-2] crawled=61000 queue=4894079 skipped=19410
+2026-05-15 14:53:52,883 [INFO] [worker-5] crawled=61500 queue=4954890 skipped=19410
+2026-05-15 15:06:47,782 [INFO] [worker-18] crawled=62000 queue=5010400 skipped=19410
+2026-05-15 15:18:55,136 [INFO] [worker-5] crawled=62500 queue=5060239 skipped=19410
+2026-05-15 15:30:34,801 [INFO] [worker-6] crawled=63000 queue=5104730 skipped=19413
+2026-05-15 15:40:17,224 [INFO] [worker-9] crawled=63500 queue=5143601 skipped=19514
+2026-05-15 15:54:04,930 [INFO] [worker-0] crawled=64000 queue=5230117 skipped=19595
+2026-05-15 16:07:05,340 [INFO] [worker-1] crawled=64500 queue=5301501 skipped=19620
+2026-05-15 16:17:26,729 [INFO] [worker-11] crawled=65000 queue=5337343 skipped=19636
+2026-05-15 16:24:29,360 [INFO] [worker-12] crawled=65500 queue=5359244 skipped=19664
+2026-05-15 16:31:48,159 [INFO] [worker-6] crawled=66000 queue=5380660 skipped=19736
+2026-05-15 16:40:42,998 [INFO] [worker-15] crawled=66500 queue=5415083 skipped=20692
+2026-05-15 16:53:01,206 [INFO] [worker-6] crawled=67000 queue=5494370 skipped=20729
+2026-05-15 17:09:56,202 [INFO] [worker-15] crawled=67500 queue=5632453 skipped=20792
+2026-05-15 17:16:50,125 [INFO] [worker-7] crawled=68000 queue=5640789 skipped=20920
+2026-05-15 17:19:07,056 [ERROR] [worker-16] Unexpected error on http://erzyaks.ru/vikivesna-2017-internet-marafon-statej-priurochen-ko-dnyu-erzyanskogo-yazyka/: 'idna' codec can't encode characters in position 16-97: label too long
+Traceback (most recent call last):
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/crawler.py", line 187, in worker
+    async with session.get(
+               ~~~~~~~~~~~^
+        url,
+        ^^^^
+    ...<2 lines>...
+        allow_redirects=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 1521, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/encodings/idna.py", line 203, in encode
+    raise UnicodeEncodeError("idna", input, offset, offset+len(label),
+                             "label too long")
+UnicodeEncodeError: 'idna' codec can't encode characters in position 16-97: label too long
+encoding with 'idna' codec failed
+2026-05-15 17:19:11,543 [ERROR] [worker-2] Unexpected error on http://erzyaks.ru/erzyanskie-vikipedisty-sozdali-vtoruyu-v-rossii-yuzer-gruppu-vikimedia%E2%80%8E/: 'idna' codec can't encode characters in position 16-100: label too long
+Traceback (most recent call last):
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/crawler.py", line 187, in worker
+    async with session.get(
+               ~~~~~~~~~~~^
+        url,
+        ^^^^
+    ...<2 lines>...
+        allow_redirects=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 1521, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/encodings/idna.py", line 203, in encode
+    raise UnicodeEncodeError("idna", input, offset, offset+len(label),
+                             "label too long")
+UnicodeEncodeError: 'idna' codec can't encode characters in position 16-100: label too long
+encoding with 'idna' codec failed
+2026-05-15 17:19:18,513 [ERROR] [worker-5] Unexpected error on http://erzyaks.ru/erzyanskie-aktivisty-rossii-uchastvovali-v-programme-open-world-v-ssha/: 'idna' codec can't encode characters in position 16-91: label too long
+Traceback (most recent call last):
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/crawler.py", line 187, in worker
+    async with session.get(
+               ~~~~~~~~~~~^
+        url,
+        ^^^^
+    ...<2 lines>...
+        allow_redirects=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 1521, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/dev-disk-by-uuid-f613ff2d-502b-4ba4-a035-9bd4b06fc7e9/storage/Code Files/searchEngine/.venv/lib/python3.13/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.13/socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/encodings/idna.py", line 203, in encode
+    raise UnicodeEncodeError("idna", input, offset, offset+len(label),
+                             "label too long")
+UnicodeEncodeError: 'idna' codec can't encode characters in position 16-91: label too long
+encoding with 'idna' codec failed
+2026-05-15 17:24:22,117 [INFO] [worker-10] crawled=68500 queue=5671050 skipped=21150
+2026-05-15 17:32:53,212 [INFO] [worker-9] crawled=69000 queue=5698418 skipped=21203
+2026-05-15 17:41:54,652 [INFO] [worker-15] crawled=69500 queue=5725746 skipped=21241
+2026-05-15 17:49:25,116 [INFO] [worker-18] crawled=70000 queue=5752599 skipped=21425
+2026-05-15 17:58:13,565 [INFO] [worker-16] crawled=70500 queue=5796050 skipped=21503
+2026-05-15 18:08:54,083 [INFO] [worker-2] crawled=71000 queue=5847002 skipped=21684
+2026-05-15 18:16:54,864 [INFO] [worker-5] crawled=71500 queue=5860218 skipped=21879
+2026-05-15 18:32:38,009 [INFO] [worker-15] crawled=72000 queue=5952837 skipped=21898
+2026-05-15 18:46:26,084 [INFO] [worker-17] crawled=72500 queue=6021490 skipped=21932
+2026-05-15 18:57:43,832 [INFO] [worker-16] crawled=73000 queue=6076621 skipped=21973
+2026-05-15 19:15:24,370 [INFO] [worker-7] crawled=73500 queue=6180217 skipped=22043
+2026-05-15 19:23:49,390 [INFO] [worker-10] crawled=74000 queue=6203108 skipped=22243
+2026-05-15 19:34:04,547 [INFO] [worker-2] crawled=74500 queue=6250220 skipped=22296
+2026-05-15 19:41:51,327 [INFO] [worker-7] crawled=75000 queue=6274766 skipped=22408
+2026-05-15 19:55:40,151 [INFO] [worker-2] crawled=75500 queue=6349756 skipped=22457
+2026-05-15 20:09:52,907 [INFO] [worker-15] crawled=76000 queue=6430075 skipped=22845
+2026-05-15 20:17:58,328 [INFO] [worker-3] crawled=76500 queue=6461830 skipped=22997
+2026-05-15 20:25:05,405 [INFO] [worker-8] crawled=77000 queue=6484311 skipped=23290
+2026-05-15 20:34:20,400 [INFO] [worker-8] crawled=77500 queue=6507257 skipped=23395
+2026-05-15 20:41:28,470 [INFO] [worker-17] crawled=78000 queue=6531557 skipped=23911
+2026-05-15 20:48:01,011 [INFO] [worker-14] crawled=78500 queue=6549926 skipped=24255
+2026-05-15 20:54:59,259 [INFO] [worker-8] crawled=79000 queue=6578025 skipped=24891
+2026-05-15 21:02:30,773 [INFO] [worker-17] crawled=79500 queue=6618312 skipped=25283
+2026-05-15 21:10:16,667 [INFO] [worker-10] crawled=80000 queue=6637378 skipped=26503
+2026-05-15 21:18:47,193 [INFO] [worker-6] crawled=80500 queue=6653695 skipped=26700
+2026-05-15 21:24:25,416 [INFO] [worker-7] crawled=81000 queue=6683045 skipped=27058
+2026-05-15 21:32:17,882 [INFO] [worker-17] crawled=81500 queue=6716833 skipped=27544
+2026-05-15 21:40:07,871 [INFO] [worker-15] crawled=82000 queue=6750269 skipped=28431
+2026-05-15 21:47:41,568 [INFO] [worker-3] crawled=82500 queue=6780798 skipped=28839
+2026-05-15 21:54:29,015 [INFO] [worker-19] crawled=83000 queue=6808674 skipped=29266
+2026-05-15 21:58:50,635 [INFO] [worker-19] crawled=83500 queue=6831318 skipped=29493
+2026-05-15 22:05:14,983 [INFO] [worker-8] crawled=84000 queue=6858231 skipped=29842
+2026-05-15 22:11:34,331 [INFO] [worker-16] crawled=84500 queue=6882824 skipped=30038
+2026-05-15 22:18:37,398 [INFO] [worker-18] crawled=85000 queue=6905372 skipped=30454
+2026-05-15 22:24:27,937 [INFO] [worker-7] crawled=85500 queue=6924569 skipped=30864
+2026-05-15 22:29:58,684 [INFO] [worker-6] crawled=86000 queue=6946489 skipped=31499
+2026-05-15 22:35:52,952 [INFO] [worker-5] crawled=86500 queue=6965791 skipped=31949
+2026-05-15 22:41:51,184 [INFO] [worker-8] crawled=87000 queue=6989603 skipped=32143
+2026-05-15 22:47:46,987 [INFO] [worker-16] crawled=87500 queue=7008811 skipped=32551
+2026-05-15 22:55:21,990 [INFO] [worker-4] crawled=88000 queue=7035444 skipped=32846
+2026-05-15 23:03:54,497 [INFO] [worker-6] crawled=88500 queue=7056164 skipped=33198
+2026-05-15 23:10:36,481 [INFO] [worker-19] crawled=89000 queue=7076021 skipped=33493
+2026-05-15 23:19:03,774 [INFO] [worker-17] crawled=89500 queue=7100921 skipped=33989
+2026-05-15 23:27:33,284 [INFO] [worker-2] crawled=90000 queue=7120957 skipped=34099
+2026-05-15 23:34:38,449 [INFO] [worker-19] crawled=90500 queue=7141113 skipped=34457
+2026-05-15 23:45:28,890 [INFO] [worker-0] crawled=91000 queue=7190602 skipped=34705
+2026-05-15 23:52:34,982 [INFO] [worker-18] crawled=91500 queue=7202760 skipped=34861
+2026-05-16 00:01:10,601 [INFO] [worker-9] crawled=92000 queue=7236591 skipped=35155
+2026-05-16 00:10:57,826 [INFO] [worker-11] crawled=92500 queue=7271082 skipped=35383
+2026-05-16 00:19:01,679 [INFO] [worker-4] crawled=93000 queue=7304031 skipped=35776
+2026-05-16 00:27:32,712 [INFO] [worker-4] crawled=93500 queue=7333408 skipped=36187
+2026-05-16 00:36:17,490 [INFO] [worker-13] crawled=94000 queue=7368723 skipped=36354
+2026-05-16 00:46:30,486 [INFO] [worker-9] crawled=94500 queue=7406066 skipped=36531
+2026-05-16 00:54:26,948 [INFO] [worker-12] crawled=95000 queue=7435008 skipped=36962
+2026-05-16 01:04:07,489 [INFO] [worker-19] crawled=95500 queue=7465776 skipped=37265
+2026-05-16 01:13:22,800 [INFO] [worker-12] crawled=96000 queue=7505200 skipped=37569
+2026-05-16 01:20:14,387 [INFO] [worker-4] crawled=96500 queue=7522925 skipped=38011
+2026-05-16 01:27:03,887 [INFO] [worker-1] crawled=97000 queue=7539596 skipped=38381
+2026-05-16 01:33:15,666 [INFO] [worker-13] crawled=97500 queue=7560606 skipped=38879
+2026-05-16 01:42:44,710 [INFO] [worker-19] crawled=98000 queue=7598110 skipped=39194
+2026-05-16 01:50:41,214 [INFO] [worker-3] crawled=98500 queue=7631845 skipped=39733
+2026-05-16 01:59:51,734 [INFO] [worker-7] crawled=99000 queue=7660667 skipped=39929
+2026-05-16 02:09:33,732 [INFO] [worker-10] crawled=99500 queue=7690034 skipped=40208
+2026-05-16 02:20:03,131 [INFO] [worker-14] crawled=100000 queue=7733834 skipped=40548
+2026-05-16 02:28:45,193 [INFO] [worker-16] crawled=100500 queue=7760285 skipped=40813
+2026-05-16 02:39:49,686 [INFO] [worker-9] crawled=101000 queue=7804778 skipped=41066
+2026-05-16 02:46:47,754 [INFO] [worker-16] crawled=101500 queue=7824600 skipped=41206
+2026-05-16 02:54:08,315 [INFO] [worker-17] crawled=102000 queue=7843749 skipped=41476
+2026-05-16 03:01:45,589 [INFO] [worker-16] crawled=102500 queue=7859330 skipped=41904
+2026-05-16 03:07:42,110 [INFO] [worker-19] crawled=103000 queue=7876870 skipped=42243
+2026-05-16 03:15:18,192 [INFO] [worker-3] crawled=103500 queue=7889569 skipped=42464
+2026-05-16 03:24:48,168 [INFO] [worker-9] crawled=104000 queue=7922003 skipped=42796
+2026-05-16 03:31:16,829 [INFO] [worker-4] crawled=104500 queue=7936758 skipped=42981
+2026-05-16 03:38:38,526 [INFO] [worker-6] crawled=105000 queue=7958682 skipped=43192
+2026-05-16 03:46:26,915 [INFO] [worker-7] crawled=105500 queue=7973699 skipped=43307
+2026-05-16 03:56:40,382 [INFO] [worker-13] crawled=106000 queue=8012256 skipped=43366
+2026-05-16 04:03:31,396 [INFO] [worker-10] crawled=106500 queue=8033196 skipped=43682
+2026-05-16 04:10:35,929 [INFO] [worker-4] crawled=107000 queue=8055332 skipped=43940
+2026-05-16 04:19:54,403 [INFO] [worker-15] crawled=107500 queue=8079864 skipped=43962
+2026-05-16 04:29:07,054 [INFO] [worker-4] crawled=108000 queue=8104831 skipped=44800
+2026-05-16 04:37:04,816 [INFO] [worker-13] crawled=108500 queue=8122731 skipped=45033
+2026-05-16 04:44:30,291 [INFO] [worker-9] crawled=109000 queue=8143684 skipped=45183
+2026-05-16 04:53:40,005 [INFO] [worker-5] crawled=109500 queue=8173737 skipped=45303
+2026-05-16 05:01:56,930 [INFO] [worker-2] crawled=110000 queue=8195788 skipped=45476
+2026-05-16 05:09:42,932 [INFO] [worker-3] crawled=110500 queue=8207349 skipped=45604
+2026-05-16 05:17:43,471 [INFO] [worker-6] crawled=111000 queue=8219545 skipped=45709
+2026-05-16 05:25:54,580 [INFO] [worker-12] crawled=111500 queue=8242052 skipped=45916
+2026-05-16 05:34:41,874 [INFO] [worker-9] crawled=112000 queue=8267741 skipped=46113
+2026-05-16 05:43:30,119 [INFO] [worker-9] crawled=112500 queue=8289426 skipped=46180
+2026-05-16 05:51:08,939 [INFO] [worker-4] crawled=113000 queue=8311012 skipped=46440
+2026-05-16 05:59:12,419 [INFO] [worker-1] crawled=113500 queue=8334640 skipped=46650
+2026-05-16 06:07:14,524 [INFO] [worker-14] crawled=114000 queue=8353427 skipped=46743
+2026-05-16 06:13:53,411 [INFO] [worker-19] crawled=114500 queue=8372357 skipped=47112
+2026-05-16 06:20:44,514 [INFO] [worker-11] crawled=115000 queue=8388420 skipped=47346
+2026-05-16 06:28:11,852 [INFO] [worker-8] crawled=115500 queue=8403853 skipped=47590
+2026-05-16 06:34:18,626 [INFO] [worker-5] crawled=116000 queue=8421402 skipped=47844
+2026-05-16 06:41:13,589 [INFO] [worker-14] crawled=116500 queue=8437145 skipped=48026
+2026-05-16 06:48:25,129 [INFO] [worker-19] crawled=117000 queue=8461585 skipped=48332
+2026-05-16 06:56:03,271 [INFO] [worker-17] crawled=117500 queue=8471031 skipped=48446
+2026-05-16 07:04:38,165 [INFO] [worker-6] crawled=118000 queue=8494660 skipped=48576
+2026-05-16 07:14:24,709 [INFO] [worker-15] crawled=118500 queue=8528910 skipped=48760
+2026-05-16 07:21:43,003 [INFO] [worker-3] crawled=119000 queue=8539908 skipped=49028
+2026-05-16 07:28:06,405 [INFO] [worker-0] crawled=119500 queue=8551768 skipped=49205
+2026-05-16 07:36:45,628 [INFO] [worker-18] crawled=120000 queue=8587169 skipped=49551
+2026-05-16 07:44:52,323 [INFO] [worker-18] crawled=120500 queue=8598276 skipped=49616
+2026-05-16 07:51:33,479 [INFO] [worker-18] crawled=121000 queue=8614520 skipped=49938
+2026-05-16 07:59:33,483 [INFO] [worker-15] crawled=121500 queue=8628133 skipped=50144
+2026-05-16 08:07:21,774 [INFO] [worker-6] crawled=122000 queue=8653382 skipped=50507
+2026-05-16 08:15:17,411 [INFO] [worker-17] crawled=122500 queue=8672720 skipped=50603
+2026-05-16 08:22:49,390 [INFO] [worker-8] crawled=123000 queue=8696715 skipped=50973
+2026-05-16 08:31:59,613 [INFO] [worker-8] crawled=123500 queue=8729234 skipped=51299
+2026-05-16 08:39:02,629 [INFO] [worker-11] crawled=124000 queue=8756705 skipped=51670
+2026-05-16 08:46:29,022 [INFO] [worker-15] crawled=124500 queue=8768641 skipped=51748
+2026-05-16 08:54:48,183 [INFO] [worker-8] crawled=125000 queue=8787518 skipped=51799
+2026-05-16 09:00:35,792 [INFO] [worker-11] crawled=125500 queue=8805908 skipped=52177
+2026-05-16 09:05:34,818 [INFO] [worker-14] crawled=126000 queue=8837897 skipped=52501
+2026-05-16 09:09:15,658 [INFO] [worker-10] crawled=126500 queue=8850036 skipped=52687
+2026-05-16 09:14:09,624 [INFO] [worker-11] crawled=127000 queue=8863699 skipped=52930
+2026-05-16 09:16:46,959 [INFO] [worker-15] crawled=127500 queue=8874527 skipped=53149
+2026-05-16 09:20:24,517 [INFO] [worker-14] crawled=128000 queue=8888760 skipped=53309
+2026-05-16 09:22:49,603 [INFO] [worker-0] crawled=128500 queue=8898967 skipped=53504
+2026-05-16 09:26:05,654 [INFO] [worker-11] crawled=129000 queue=8911481 skipped=53907
+2026-05-16 09:31:45,488 [INFO] [worker-3] crawled=129500 queue=8930081 skipped=54622
+2026-05-16 09:40:40,779 [INFO] [worker-14] crawled=130000 queue=8965696 skipped=54977
+2026-05-16 09:49:17,564 [INFO] [worker-6] crawled=130500 queue=8997621 skipped=55298
+2026-05-16 09:57:26,599 [INFO] [worker-14] crawled=131000 queue=9024295 skipped=55692
+2026-05-16 10:05:44,359 [INFO] [worker-8] crawled=131500 queue=9062050 skipped=56106
+2026-05-16 10:11:40,639 [INFO] [worker-11] crawled=132000 queue=9082854 skipped=56770
+2026-05-16 10:19:01,633 [INFO] [worker-3] crawled=132500 queue=9103615 skipped=57094
+2026-05-16 10:26:15,743 [INFO] [worker-15] crawled=133000 queue=9132640 skipped=57646
+2026-05-16 10:34:48,199 [INFO] [worker-4] crawled=133500 queue=9167608 skipped=59022
+2026-05-16 10:43:39,950 [INFO] [worker-17] crawled=134000 queue=9200720 skipped=59183
+2026-05-16 10:52:53,201 [INFO] [worker-14] crawled=134500 queue=9230343 skipped=59246
+2026-05-16 11:00:53,262 [INFO] [worker-6] crawled=135000 queue=9245007 skipped=60060
+2026-05-16 11:08:46,270 [INFO] [worker-15] crawled=135500 queue=9258655 skipped=60674
+2026-05-16 11:14:19,208 [INFO] [worker-3] crawled=136000 queue=9276061 skipped=60942
+2026-05-16 11:19:57,822 [INFO] [worker-2] crawled=136500 queue=9294697 skipped=61123
+2026-05-16 11:27:34,213 [INFO] [worker-17] crawled=137000 queue=9307828 skipped=61561
+2026-05-16 11:35:27,807 [INFO] [worker-16] crawled=137500 queue=9334644 skipped=61799
+2026-05-16 11:40:35,528 [INFO] [worker-12] crawled=138000 queue=9357258 skipped=62209
+2026-05-16 11:50:36,054 [INFO] [worker-19] crawled=138500 queue=9393535 skipped=62439
+2026-05-16 11:57:11,278 [INFO] [worker-10] crawled=139000 queue=9415737 skipped=62954
+2026-05-16 12:03:52,509 [INFO] [worker-4] crawled=139500 queue=9435759 skipped=63278
+2026-05-16 12:10:25,810 [INFO] [worker-2] crawled=140000 queue=9455071 skipped=63612
+2026-05-16 12:16:52,451 [INFO] [worker-7] crawled=140500 queue=9475712 skipped=63914
+2026-05-16 12:25:39,407 [INFO] [worker-6] crawled=141000 queue=9509899 skipped=64038
+2026-05-16 12:32:51,414 [INFO] [worker-15] crawled=141500 queue=9524117 skipped=64168
+2026-05-16 12:40:02,229 [INFO] [worker-15] crawled=142000 queue=9548426 skipped=64514
+2026-05-16 12:47:36,039 [INFO] [worker-15] crawled=142500 queue=9564428 skipped=64688
+2026-05-16 12:55:11,201 [INFO] [worker-9] crawled=143000 queue=9588370 skipped=64948
+2026-05-16 13:03:57,143 [INFO] [worker-2] crawled=143500 queue=9606679 skipped=64983
+2026-05-16 13:10:53,332 [INFO] [worker-5] crawled=144000 queue=9624106 skipped=65275
+2026-05-16 13:18:53,877 [INFO] [worker-16] crawled=144500 queue=9652815 skipped=65444
+2026-05-16 13:26:41,845 [INFO] [worker-16] crawled=145000 queue=9686832 skipped=65687
+2026-05-16 13:34:12,254 [INFO] [worker-16] crawled=145500 queue=9710520 skipped=65902
+2026-05-16 13:41:08,097 [INFO] [worker-14] crawled=146000 queue=9728353 skipped=66154
+2026-05-16 13:49:43,951 [INFO] [worker-8] crawled=146500 queue=9763259 skipped=66326
+2026-05-16 13:56:32,867 [INFO] [worker-14] crawled=147000 queue=9780925 skipped=66656
+2026-05-16 14:03:37,909 [INFO] [worker-9] crawled=147500 queue=9797930 skipped=66877
+2026-05-16 14:11:35,459 [INFO] [worker-15] crawled=148000 queue=9818979 skipped=67020
+2026-05-16 14:18:56,679 [INFO] [worker-5] crawled=148500 queue=9833389 skipped=67202
+2026-05-16 14:25:16,732 [INFO] [worker-11] crawled=149000 queue=9854771 skipped=67616
+2026-05-16 14:31:18,173 [INFO] [worker-15] crawled=149500 queue=9868151 skipped=67956
+2026-05-16 14:38:54,423 [INFO] [worker-1] crawled=150000 queue=9887223 skipped=68168
+2026-05-16 14:46:31,710 [INFO] [worker-1] crawled=150500 queue=9898577 skipped=68243
+2026-05-16 14:55:04,224 [INFO] [worker-10] crawled=151000 queue=9927145 skipped=68500
+2026-05-16 15:04:59,423 [INFO] [worker-18] crawled=151500 queue=9973818 skipped=68626
+2026-05-16 15:12:17,096 [INFO] [worker-17] crawled=152000 queue=9989732 skipped=68912
+2026-05-16 15:19:13,817 [INFO] [worker-15] crawled=152500 queue=10007420 skipped=69341
+2026-05-16 15:28:00,614 [INFO] [worker-17] crawled=153000 queue=10029929 skipped=69471
+2026-05-16 15:34:07,771 [INFO] [worker-4] crawled=153500 queue=10050689 skipped=70131
+2026-05-16 15:41:01,373 [INFO] [worker-5] crawled=154000 queue=10070810 skipped=70408
+2026-05-16 15:49:40,967 [INFO] [worker-3] crawled=154500 queue=10093848 skipped=70579
+2026-05-16 15:57:16,720 [INFO] [worker-13] crawled=155000 queue=10115807 skipped=70806
+2026-05-16 16:06:15,767 [INFO] [worker-2] crawled=155500 queue=10145560 skipped=71142
+2026-05-16 16:14:24,703 [INFO] [worker-17] crawled=156000 queue=10169089 skipped=71435
+2026-05-16 16:21:15,837 [INFO] [worker-7] crawled=156500 queue=10189496 skipped=71698
+2026-05-16 16:28:15,161 [INFO] [worker-8] crawled=157000 queue=10208144 skipped=71895
+2026-05-16 16:37:02,693 [INFO] [worker-9] crawled=157500 queue=10230559 skipped=72002
+2026-05-16 16:40:48,744 [INFO] [worker-8] crawled=158000 queue=10239694 skipped=72242
+2026-05-16 16:44:03,049 [INFO] [worker-2] crawled=158500 queue=10249033 skipped=72584
+2026-05-16 16:52:42,803 [INFO] [worker-2] crawled=159000 queue=10285606 skipped=72919
+2026-05-16 16:59:08,784 [INFO] [worker-13] crawled=159500 queue=10306562 skipped=73304
+2026-05-16 17:06:21,543 [INFO] [worker-15] crawled=160000 queue=10327712 skipped=73728
+2026-05-16 17:14:03,905 [INFO] [worker-15] crawled=160500 queue=10355145 skipped=73936
+2026-05-16 17:20:45,185 [INFO] [worker-15] crawled=161000 queue=10373764 skipped=74367
+2026-05-16 17:27:00,632 [INFO] [worker-19] crawled=161500 queue=10394336 skipped=74834
+2026-05-16 17:33:11,615 [INFO] [worker-16] crawled=162000 queue=10405605 skipped=75166
+2026-05-16 17:38:32,296 [INFO] [worker-11] crawled=162500 queue=10419591 skipped=75700
+2026-05-16 17:46:23,362 [INFO] [worker-18] crawled=163000 queue=10444471 skipped=76247
+2026-05-16 17:53:22,486 [INFO] [worker-15] crawled=163500 queue=10466867 skipped=76696
+2026-05-16 18:01:11,062 [INFO] [worker-6] crawled=164000 queue=10487069 skipped=77101
+2026-05-16 18:09:29,582 [INFO] [worker-19] crawled=164500 queue=10507493 skipped=77483
+2026-05-16 18:16:27,636 [INFO] [worker-10] crawled=165000 queue=10526847 skipped=77763
+2026-05-16 18:22:57,652 [INFO] [worker-5] crawled=165500 queue=10540930 skipped=78033
+2026-05-16 18:30:05,846 [INFO] [worker-13] crawled=166000 queue=10556238 skipped=78339
+2026-05-16 18:38:08,553 [INFO] [worker-0] crawled=166500 queue=10576814 skipped=78621
+2026-05-16 18:45:11,265 [INFO] [worker-13] crawled=167000 queue=10593491 skipped=79163
+2026-05-16 18:52:58,309 [INFO] [worker-3] crawled=167500 queue=10625244 skipped=79642
+2026-05-16 19:00:22,160 [INFO] [worker-19] crawled=168000 queue=10650308 skipped=80046
+2026-05-16 19:06:20,568 [INFO] [worker-10] crawled=168500 queue=10666345 skipped=80568
+2026-05-16 19:15:27,629 [INFO] [worker-3] crawled=169000 queue=10696314 skipped=80818
+2026-05-16 19:22:38,251 [INFO] [worker-5] crawled=169500 queue=10717327 skipped=81349
+2026-05-16 19:28:01,314 [INFO] [worker-0] crawled=170000 queue=10731073 skipped=81974
+2026-05-16 19:35:31,070 [INFO] [worker-10] crawled=170500 queue=10761049 skipped=82566
+2026-05-16 19:45:36,587 [INFO] [worker-3] crawled=171000 queue=10807790 skipped=83677
+2026-05-16 19:54:06,389 [INFO] [worker-15] crawled=171500 queue=10821874 skipped=83828
+2026-05-16 20:00:20,145 [INFO] [worker-3] crawled=172000 queue=10843101 skipped=84524
+2026-05-16 20:07:01,678 [INFO] [worker-1] crawled=172500 queue=10863783 skipped=84806
+2026-05-16 20:13:38,524 [INFO] [worker-17] crawled=173000 queue=10889125 skipped=85096
+2026-05-16 20:20:30,135 [INFO] [worker-0] crawled=173500 queue=10914253 skipped=86012
+2026-05-16 20:28:19,359 [INFO] [worker-19] crawled=174000 queue=10929645 skipped=86284
+2026-05-16 20:35:27,482 [INFO] [worker-16] crawled=174500 queue=10959362 skipped=86780
+2026-05-16 20:42:04,369 [INFO] [worker-14] crawled=175000 queue=10980705 skipped=87357
+2026-05-16 20:50:42,783 [INFO] [worker-3] crawled=175500 queue=11007176 skipped=87676
+2026-05-16 20:57:40,862 [INFO] [worker-6] crawled=176000 queue=11029602 skipped=88077
+2026-05-16 21:06:03,219 [INFO] [worker-13] crawled=176500 queue=11050680 skipped=88396
+2026-05-16 21:13:33,130 [INFO] [worker-2] crawled=177000 queue=11071351 skipped=88602
+2026-05-16 21:20:11,989 [INFO] [worker-5] crawled=177500 queue=11085015 skipped=89144
+2026-05-16 21:26:08,620 [INFO] [worker-9] crawled=178000 queue=11107940 skipped=89852
+2026-05-16 21:34:48,565 [INFO] [worker-14] crawled=178500 queue=11136393 skipped=90122
+2026-05-16 21:45:14,269 [INFO] [worker-14] crawled=179000 queue=11168182 skipped=90214
+2026-05-16 21:53:24,739 [INFO] [worker-14] crawled=179500 queue=11198628 skipped=90824
+2026-05-16 22:04:00,021 [INFO] [worker-8] crawled=180000 queue=11234173 skipped=91377
+2026-05-16 22:12:20,446 [INFO] [worker-6] crawled=180500 queue=11263404 skipped=92093
+2026-05-16 22:19:59,916 [INFO] [worker-14] crawled=181000 queue=11280140 skipped=92420
+2026-05-16 22:27:52,448 [INFO] [worker-8] crawled=181500 queue=11305965 skipped=92697
+2026-05-16 22:35:04,134 [INFO] [worker-1] crawled=182000 queue=11329611 skipped=92876
+2026-05-16 22:41:04,517 [INFO] [worker-3] crawled=182500 queue=11351289 skipped=93093
+2026-05-16 22:47:09,123 [INFO] [worker-18] crawled=183000 queue=11366843 skipped=93298
+2026-05-16 22:55:31,456 [INFO] [worker-18] crawled=183500 queue=11404587 skipped=93621
+2026-05-16 23:01:13,873 [INFO] [worker-14] crawled=184000 queue=11430251 skipped=94145
+2026-05-16 23:09:57,555 [INFO] [worker-15] crawled=184500 queue=11458875 skipped=95066
+2026-05-16 23:17:07,259 [INFO] [worker-8] crawled=185000 queue=11472244 skipped=95355
+2026-05-16 23:23:28,351 [INFO] [worker-12] crawled=185500 queue=11495574 skipped=95854
+2026-05-16 23:32:25,623 [INFO] [worker-18] crawled=186000 queue=11522123 skipped=96068
+2026-05-16 23:39:24,803 [INFO] [worker-15] crawled=186500 queue=11551654 skipped=96587
+2026-05-16 23:46:35,779 [INFO] [worker-12] crawled=187000 queue=11572856 skipped=97403
+2026-05-16 23:54:14,519 [INFO] [worker-6] crawled=187500 queue=11589517 skipped=97666
+2026-05-17 00:02:54,232 [INFO] [worker-18] crawled=188000 queue=11618329 skipped=98056
+2026-05-17 00:10:03,016 [INFO] [worker-16] crawled=188500 queue=11640172 skipped=99100
+2026-05-17 00:18:08,397 [INFO] [worker-17] crawled=189000 queue=11656714 skipped=99949
+2026-05-17 00:23:44,511 [INFO] [worker-7] crawled=189500 queue=11674377 skipped=100148
+2026-05-17 00:30:03,307 [INFO] [worker-7] crawled=190000 queue=11703085 skipped=100571
+2026-05-17 00:38:21,492 [INFO] [worker-12] crawled=190500 queue=11729603 skipped=100829
+2026-05-17 00:44:44,803 [INFO] [worker-4] crawled=191000 queue=11751183 skipped=101215
+2026-05-17 00:54:49,874 [INFO] [worker-6] crawled=191500 queue=11788419 skipped=101614
+2026-05-17 01:03:14,279 [INFO] [worker-8] crawled=192000 queue=11814399 skipped=101899
+2026-05-17 01:12:03,259 [INFO] [worker-4] crawled=192500 queue=11848978 skipped=102130
+2026-05-17 01:20:30,209 [INFO] [worker-5] crawled=193000 queue=11876249 skipped=102311
+2026-05-17 01:30:22,404 [INFO] [worker-4] crawled=193500 queue=11905616 skipped=102312
+2026-05-17 01:35:39,568 [INFO] [worker-18] crawled=194000 queue=11927683 skipped=103201
+2026-05-17 01:45:00,008 [INFO] [worker-17] crawled=194500 queue=11965768 skipped=103658
+2026-05-17 01:53:19,469 [INFO] [worker-5] crawled=195000 queue=12001475 skipped=104321
+2026-05-17 02:02:18,611 [INFO] [worker-7] crawled=195500 queue=12035914 skipped=104773
+2026-05-17 02:08:42,808 [INFO] [worker-1] crawled=196000 queue=12048182 skipped=105039
+2026-05-17 02:14:27,261 [INFO] [worker-3] crawled=196500 queue=12067652 skipped=105297
+2026-05-17 02:21:17,002 [INFO] [worker-13] crawled=197000 queue=12085962 skipped=105668
+2026-05-17 02:27:45,176 [INFO] [worker-18] crawled=197500 queue=12103158 skipped=106003
+2026-05-17 02:33:55,596 [INFO] [worker-4] crawled=198000 queue=12121479 skipped=106248
+2026-05-17 02:38:25,428 [INFO] [worker-6] crawled=198500 queue=12139334 skipped=106753
+2026-05-17 02:44:48,819 [INFO] [worker-19] crawled=199000 queue=12162289 skipped=107227
+2026-05-17 02:50:44,928 [INFO] [worker-0] crawled=199500 queue=12185227 skipped=107690
+2026-05-17 02:56:08,112 [INFO] [worker-18] crawled=200000 queue=12204704 skipped=108120
+2026-05-17 03:01:30,527 [INFO] [worker-4] crawled=200500 queue=12221410 skipped=108501
+2026-05-17 03:09:22,444 [INFO] [worker-10] crawled=201000 queue=12235454 skipped=108600
+2026-05-17 03:14:41,035 [INFO] [worker-5] crawled=201500 queue=12250459 skipped=108801
+2026-05-17 03:22:14,579 [INFO] [worker-12] crawled=202000 queue=12265653 skipped=109090
+2026-05-17 03:30:59,253 [INFO] [worker-2] crawled=202500 queue=12298313 skipped=109538
+2026-05-17 03:37:23,261 [INFO] [worker-4] crawled=203000 queue=12322983 skipped=110241
+2026-05-17 03:45:23,540 [INFO] [worker-0] crawled=203500 queue=12349392 skipped=110643
+2026-05-17 03:53:41,132 [INFO] [worker-12] crawled=204000 queue=12383181 skipped=111101
+2026-05-17 04:00:33,894 [INFO] [worker-11] crawled=204500 queue=12398492 skipped=111526
+2026-05-17 04:08:31,484 [INFO] [worker-0] crawled=205000 queue=12423362 skipped=111784
+2026-05-17 04:15:32,178 [INFO] [worker-6] crawled=205500 queue=12448332 skipped=112339
+2026-05-17 04:21:59,032 [INFO] [worker-5] crawled=206000 queue=12470782 skipped=112851
+2026-05-17 04:28:51,638 [INFO] [worker-4] crawled=206500 queue=12493142 skipped=113377
+2026-05-17 04:38:12,720 [INFO] [worker-19] crawled=207000 queue=12521503 skipped=113809
+2026-05-17 04:46:58,742 [INFO] [worker-2] crawled=207500 queue=12545906 skipped=114080
+2026-05-17 04:53:40,262 [INFO] [worker-18] crawled=208000 queue=12570072 skipped=114756
+2026-05-17 04:59:54,843 [INFO] [worker-3] crawled=208500 queue=12587152 skipped=115139
+2026-05-17 05:08:03,550 [INFO] [worker-5] crawled=209000 queue=12600606 skipped=115288
+2026-05-17 05:16:34,819 [INFO] [worker-12] crawled=209500 queue=12618422 skipped=116186
+2026-05-17 05:24:30,960 [INFO] [worker-17] crawled=210000 queue=12640444 skipped=116480
+2026-05-17 05:30:42,678 [INFO] [worker-2] crawled=210500 queue=12671075 skipped=116831
+2026-05-17 05:39:41,710 [INFO] [worker-9] crawled=211000 queue=12698461 skipped=117046
+2026-05-17 05:48:56,555 [INFO] [worker-18] crawled=211500 queue=12727230 skipped=117312
+2026-05-17 05:56:16,318 [INFO] [worker-2] crawled=212000 queue=12752735 skipped=117757
+2026-05-17 06:06:28,523 [INFO] [worker-12] crawled=212500 queue=12777174 skipped=117836
+2026-05-17 06:16:30,627 [INFO] [worker-13] crawled=213000 queue=12801754 skipped=117889
+2026-05-17 06:25:25,588 [INFO] [worker-14] crawled=213500 queue=12832116 skipped=118240
+2026-05-17 06:31:22,351 [INFO] [worker-18] crawled=214000 queue=12849081 skipped=118621
+2026-05-17 06:39:58,818 [INFO] [worker-10] crawled=214500 queue=12878889 skipped=118917
+2026-05-17 06:50:15,217 [INFO] [worker-17] crawled=215000 queue=12917982 skipped=119184
+2026-05-17 06:59:50,043 [INFO] [worker-14] crawled=215500 queue=12939857 skipped=119282
+2026-05-17 07:05:53,195 [INFO] [worker-17] crawled=216000 queue=12961347 skipped=119788
+2026-05-17 07:12:31,972 [INFO] [worker-11] crawled=216500 queue=12981620 skipped=120412
+2026-05-17 07:18:52,267 [INFO] [worker-10] crawled=217000 queue=13002602 skipped=120930
+2026-05-17 07:28:05,754 [INFO] [worker-12] crawled=217500 queue=13033531 skipped=121234
+2026-05-17 07:38:03,087 [INFO] [worker-11] crawled=218000 queue=13065044 skipped=121543
+2026-05-17 07:45:35,185 [INFO] [worker-14] crawled=218500 queue=13085949 skipped=122160
+2026-05-17 07:57:28,810 [INFO] [worker-8] crawled=219000 queue=13125198 skipped=122853
+2026-05-17 08:08:09,736 [INFO] [worker-10] crawled=219500 queue=13160370 skipped=123493
+2026-05-17 08:18:14,473 [INFO] [worker-18] crawled=220000 queue=13184653 skipped=123528
+2026-05-17 08:27:10,359 [INFO] [worker-7] crawled=220500 queue=13198610 skipped=123544
+2026-05-17 08:36:29,583 [INFO] [worker-7] crawled=221000 queue=13228326 skipped=123913
+2026-05-17 08:43:58,490 [INFO] [worker-5] crawled=221500 queue=13255567 skipped=124330
+2026-05-17 08:54:15,002 [INFO] [worker-14] crawled=222000 queue=13285891 skipped=124469
+2026-05-17 09:00:14,257 [INFO] [worker-15] crawled=222500 queue=13300652 skipped=124697
+2026-05-17 09:07:36,849 [INFO] [worker-4] crawled=223000 queue=13316306 skipped=125096
+2026-05-17 09:16:20,398 [INFO] [worker-3] crawled=223500 queue=13330210 skipped=125630
+2026-05-17 09:22:21,726 [INFO] [worker-7] crawled=224000 queue=13352330 skipped=125980
+2026-05-17 09:29:16,421 [INFO] [worker-18] crawled=224500 queue=13370323 skipped=126264
+2026-05-17 09:35:35,885 [INFO] [worker-12] crawled=225000 queue=13388805 skipped=127116
+2026-05-17 09:43:03,750 [INFO] [worker-7] crawled=225500 queue=13403214 skipped=127554
+2026-05-17 09:52:06,417 [INFO] [worker-12] crawled=226000 queue=13432365 skipped=127817
+2026-05-17 10:00:43,666 [INFO] [worker-6] crawled=226500 queue=13448525 skipped=127986
+2026-05-17 10:09:06,500 [INFO] [worker-16] crawled=227000 queue=13476829 skipped=128438
+2026-05-17 10:18:15,451 [INFO] [worker-2] crawled=227500 queue=13503222 skipped=128699
+2026-05-17 10:25:32,224 [INFO] [worker-0] crawled=228000 queue=13521955 skipped=129131
+2026-05-17 10:34:11,564 [INFO] [worker-19] crawled=228500 queue=13533607 skipped=129140
+2026-05-17 10:42:03,179 [INFO] [worker-16] crawled=229000 queue=13556899 skipped=129408
+2026-05-17 10:49:45,619 [INFO] [worker-13] crawled=229500 queue=13576650 skipped=129688
+2026-05-17 10:57:45,668 [INFO] [worker-19] crawled=230000 queue=13603403 skipped=130034
+2026-05-17 11:04:55,929 [INFO] [worker-15] crawled=230500 queue=13620871 skipped=130253
+2026-05-17 11:13:23,255 [INFO] [worker-9] crawled=231000 queue=13638544 skipped=130393
+2026-05-17 11:19:18,615 [INFO] [worker-18] crawled=231500 queue=13653260 skipped=130833
+2026-05-17 11:27:15,568 [INFO] [worker-1] crawled=232000 queue=13666599 skipped=131014
+2026-05-17 11:34:02,196 [INFO] [worker-9] crawled=232500 queue=13686296 skipped=131498
+2026-05-17 11:41:07,787 [INFO] [worker-1] crawled=233000 queue=13713075 skipped=132120
+2026-05-17 11:50:25,316 [INFO] [worker-0] crawled=233500 queue=13746698 skipped=132622
+2026-05-17 11:58:18,243 [INFO] [worker-8] crawled=234000 queue=13772221 skipped=133508
+2026-05-17 12:06:00,934 [INFO] [worker-4] crawled=234500 queue=13793910 skipped=134008
+2026-05-17 12:15:49,158 [INFO] [worker-16] crawled=235000 queue=13819490 skipped=134192
+2026-05-17 12:22:01,052 [INFO] [worker-8] crawled=235500 queue=13833881 skipped=134461
+2026-05-17 12:32:01,672 [INFO] [worker-2] crawled=236000 queue=13865266 skipped=134855
+2026-05-17 12:39:32,457 [INFO] [worker-1] crawled=236500 queue=13887160 skipped=135353
+2026-05-17 12:45:48,055 [INFO] [worker-17] crawled=237000 queue=13911045 skipped=135660
+2026-05-17 12:51:58,221 [INFO] [worker-6] crawled=237500 queue=13928508 skipped=135974
+2026-05-17 12:59:23,940 [INFO] [worker-3] crawled=238000 queue=13952989 skipped=136181
+2026-05-17 13:08:03,008 [INFO] [worker-9] crawled=238500 queue=13978322 skipped=136296
+2026-05-17 13:13:41,469 [INFO] [worker-2] crawled=239000 queue=13999393 skipped=136614
+2026-05-17 13:21:41,622 [INFO] [worker-15] crawled=239500 queue=14023741 skipped=136739
+2026-05-17 13:29:15,385 [INFO] [worker-19] crawled=240000 queue=14047860 skipped=137057
+2026-05-17 13:36:38,031 [INFO] [worker-10] crawled=240500 queue=14069409 skipped=137210
+2026-05-17 13:44:54,716 [INFO] [worker-8] crawled=241000 queue=14097914 skipped=137438
+2026-05-17 13:53:14,317 [INFO] [worker-17] crawled=241500 queue=14118937 skipped=137562
+2026-05-17 14:00:34,365 [INFO] [worker-15] crawled=242000 queue=14139950 skipped=137740
+2026-05-17 14:06:41,247 [INFO] [worker-0] crawled=242500 queue=14159590 skipped=138029
+2026-05-17 14:13:48,866 [INFO] [worker-12] crawled=243000 queue=14180109 skipped=138275
+2026-05-17 14:22:00,812 [INFO] [worker-9] crawled=243500 queue=14202583 skipped=138487
+2026-05-17 14:29:58,550 [INFO] [worker-9] crawled=244000 queue=14224991 skipped=138625
+2026-05-17 14:37:37,530 [INFO] [worker-8] crawled=244500 queue=14245869 skipped=138768
+2026-05-17 14:44:45,050 [INFO] [worker-9] crawled=245000 queue=14267040 skipped=138997
+2026-05-17 14:54:39,934 [INFO] [worker-10] crawled=245500 queue=14294470 skipped=139067
+2026-05-17 15:02:14,886 [INFO] [worker-5] crawled=246000 queue=14311682 skipped=139256
+2026-05-17 15:10:09,363 [INFO] [worker-6] crawled=246500 queue=14333624 skipped=139538
+2026-05-17 15:17:18,824 [INFO] [worker-11] crawled=247000 queue=14351216 skipped=140026
+2026-05-17 15:24:02,350 [INFO] [worker-10] crawled=247500 queue=14371835 skipped=140471
+2026-05-17 15:32:58,020 [INFO] [worker-15] crawled=248000 queue=14395271 skipped=140849
+2026-05-17 15:39:46,555 [INFO] [worker-7] crawled=248500 queue=14417163 skipped=141432
+2026-05-17 15:49:25,499 [INFO] [worker-18] crawled=249000 queue=14454753 skipped=141821
+2026-05-17 15:59:17,227 [INFO] [worker-2] crawled=249500 queue=14488885 skipped=142084
+2026-05-17 16:07:06,108 [INFO] [worker-5] crawled=250000 queue=14512420 skipped=142381
+2026-05-17 16:15:41,066 [INFO] [worker-10] crawled=250500 queue=14538781 skipped=142691
+2026-05-17 16:24:23,061 [INFO] [worker-18] crawled=251000 queue=14572727 skipped=142963
+2026-05-17 16:34:04,346 [INFO] [worker-14] crawled=251500 queue=14598086 skipped=143075
+2026-05-17 16:41:37,083 [INFO] [worker-4] crawled=252000 queue=14620594 skipped=143562
+2026-05-17 16:47:44,388 [INFO] [worker-9] crawled=252500 queue=14637501 skipped=143957
+2026-05-17 16:54:56,048 [INFO] [worker-7] crawled=253000 queue=14650602 skipped=144257
+2026-05-17 17:01:31,642 [INFO] [worker-2] crawled=253500 queue=14674109 skipped=144821
+2026-05-17 17:10:45,307 [INFO] [worker-15] crawled=254000 queue=14705289 skipped=145306
+2026-05-17 17:19:11,881 [INFO] [worker-1] crawled=254500 queue=14731749 skipped=145767
+2026-05-17 17:27:33,003 [INFO] [worker-16] crawled=255000 queue=14760035 skipped=146305
+2026-05-17 17:36:28,870 [INFO] [worker-16] crawled=255500 queue=14788928 skipped=146631
+2026-05-17 17:41:48,682 [INFO] [worker-2] crawled=256000 queue=14805482 skipped=146935
+2026-05-17 17:51:32,600 [INFO] [worker-17] crawled=256500 queue=14836274 skipped=147100
+2026-05-17 17:57:49,928 [INFO] [worker-8] crawled=257000 queue=14850712 skipped=147221
+2026-05-17 18:04:25,099 [INFO] [worker-14] crawled=257500 queue=14867919 skipped=147405
+2026-05-17 18:11:18,765 [INFO] [worker-5] crawled=258000 queue=14886329 skipped=147666
+2026-05-17 18:16:43,580 [INFO] [worker-0] crawled=258500 queue=14904358 skipped=148075
+2026-05-17 18:25:40,139 [INFO] [worker-15] crawled=259000 queue=14937915 skipped=148522
+2026-05-17 18:32:17,952 [INFO] [worker-19] crawled=259500 queue=14959037 skipped=149049
+2026-05-17 18:40:31,020 [INFO] [worker-0] crawled=260000 queue=14984841 skipped=149412
+2026-05-17 18:47:45,850 [INFO] [worker-4] crawled=260500 queue=15001939 skipped=149852
+2026-05-17 18:58:37,179 [INFO] [worker-17] crawled=261000 queue=15044621 skipped=150037
+2026-05-17 19:08:37,855 [INFO] [worker-2] crawled=261500 queue=15083395 skipped=150381
+2026-05-17 19:17:31,572 [INFO] [worker-0] crawled=262000 queue=15103763 skipped=150577
+2026-05-17 19:26:12,706 [INFO] [worker-5] crawled=262500 queue=15132164 skipped=150957
+2026-05-17 19:35:04,816 [INFO] [worker-8] crawled=263000 queue=15161665 skipped=151315
+2026-05-17 19:45:02,986 [INFO] [worker-3] crawled=263500 queue=15194803 skipped=151595
+2026-05-17 19:53:16,761 [INFO] [worker-15] crawled=264000 queue=15210593 skipped=151818
+2026-05-17 19:59:02,236 [INFO] [worker-12] crawled=264500 queue=15225123 skipped=152314
+2026-05-17 20:06:12,573 [INFO] [worker-17] crawled=265000 queue=15245534 skipped=152705
+2026-05-17 20:13:14,457 [INFO] [worker-2] crawled=265500 queue=15267247 skipped=153296
+2026-05-17 20:20:38,885 [INFO] [worker-12] crawled=266000 queue=15284439 skipped=153633
+2026-05-17 20:27:49,744 [INFO] [worker-17] crawled=266500 queue=15303528 skipped=153965
+2026-05-17 20:36:51,576 [INFO] [worker-3] crawled=267000 queue=15331347 skipped=154329
+2026-05-17 20:46:16,007 [INFO] [worker-16] crawled=267500 queue=15351802 skipped=154577
+2026-05-17 20:54:14,482 [INFO] [worker-9] crawled=268000 queue=15372676 skipped=154817
+2026-05-17 21:02:35,525 [INFO] [worker-9] crawled=268500 queue=15397961 skipped=155241
+2026-05-17 21:12:49,780 [INFO] [worker-5] crawled=269000 queue=15429812 skipped=155557
+2026-05-17 21:19:33,962 [INFO] [worker-19] crawled=269500 queue=15443375 skipped=155783
+2026-05-17 21:26:13,673 [INFO] [worker-5] crawled=270000 queue=15457835 skipped=156020
+2026-05-17 21:32:49,860 [INFO] [worker-18] crawled=270500 queue=15481739 skipped=156183
+2026-05-17 21:38:47,964 [INFO] [worker-14] crawled=271000 queue=15496380 skipped=156444
+2026-05-17 21:47:19,923 [INFO] [worker-0] crawled=271500 queue=15510627 skipped=156810
+2026-05-17 21:54:19,930 [INFO] [worker-19] crawled=272000 queue=15526735 skipped=157116
+2026-05-17 22:00:07,809 [INFO] [worker-14] crawled=272500 queue=15542945 skipped=157356
+2026-05-17 22:06:41,409 [INFO] [worker-9] crawled=273000 queue=15558585 skipped=157615
+2026-05-17 22:13:09,025 [INFO] [worker-6] crawled=273500 queue=15577829 skipped=158025
+2026-05-17 22:19:48,049 [INFO] [worker-18] crawled=274000 queue=15596259 skipped=158618
+2026-05-17 22:26:27,334 [INFO] [worker-18] crawled=274500 queue=15619548 skipped=159101
+2026-05-17 22:34:10,484 [INFO] [worker-17] crawled=275000 queue=15640690 skipped=159534
+2026-05-17 22:41:12,815 [INFO] [worker-17] crawled=275500 queue=15663093 skipped=160360
+2026-05-17 22:49:25,055 [INFO] [worker-11] crawled=276000 queue=15678461 skipped=160632
+2026-05-17 22:58:08,789 [INFO] [worker-5] crawled=276500 queue=15692650 skipped=160994
+2026-05-17 23:05:35,995 [INFO] [worker-16] crawled=277000 queue=15710781 skipped=161343
+2026-05-17 23:13:03,114 [INFO] [worker-16] crawled=277500 queue=15730956 skipped=161616
+2026-05-17 23:21:08,332 [INFO] [worker-3] crawled=278000 queue=15755854 skipped=161882
+2026-05-17 23:28:57,895 [INFO] [worker-5] crawled=278500 queue=15780309 skipped=162201
+2026-05-17 23:35:47,719 [INFO] [worker-19] crawled=279000 queue=15799908 skipped=162492
+2026-05-17 23:45:17,863 [INFO] [worker-9] crawled=279500 queue=15826880 skipped=162539
+2026-05-17 23:53:49,516 [INFO] [worker-7] crawled=280000 queue=15855750 skipped=162736
+2026-05-18 00:02:46,353 [INFO] [worker-13] crawled=280500 queue=15883068 skipped=163043
+2026-05-18 00:10:22,542 [INFO] [worker-17] crawled=281000 queue=15902056 skipped=163306
+2026-05-18 00:17:36,879 [INFO] [worker-16] crawled=281500 queue=15922745 skipped=163649
+2026-05-18 00:25:06,418 [INFO] [worker-16] crawled=282000 queue=15942124 skipped=163826
+2026-05-18 00:32:36,664 [INFO] [worker-1] crawled=282500 queue=15963795 skipped=164040
+2026-05-18 00:39:56,424 [INFO] [worker-16] crawled=283000 queue=15987910 skipped=164495
+2026-05-18 00:46:38,213 [INFO] [worker-5] crawled=283500 queue=16006560 skipped=165017
+2026-05-18 00:53:37,892 [INFO] [worker-7] crawled=284000 queue=16023625 skipped=165366
+2026-05-18 01:00:40,100 [INFO] [worker-13] crawled=284500 queue=16043623 skipped=166347
+2026-05-18 01:07:43,145 [INFO] [worker-6] crawled=285000 queue=16059969 skipped=166558
+2026-05-18 01:16:17,904 [INFO] [worker-7] crawled=285500 queue=16081464 skipped=166783
+2026-05-18 01:22:25,418 [INFO] [worker-9] crawled=286000 queue=16100261 skipped=167088
+2026-05-18 01:27:15,417 [INFO] [worker-17] crawled=286500 queue=16112525 skipped=167432
+2026-05-18 01:34:03,454 [INFO] [worker-0] crawled=287000 queue=16130300 skipped=167890
+2026-05-18 01:43:09,739 [INFO] [worker-5] crawled=287500 queue=16149439 skipped=168271
+2026-05-18 01:50:31,217 [INFO] [worker-7] crawled=288000 queue=16163965 skipped=168391
+2026-05-18 01:58:42,217 [INFO] [worker-19] crawled=288500 queue=16184233 skipped=168622
+2026-05-18 02:05:52,371 [INFO] [worker-7] crawled=289000 queue=16200150 skipped=168860
+2026-05-18 02:14:16,125 [INFO] [worker-18] crawled=289500 queue=16217335 skipped=169230
+2026-05-18 02:20:51,793 [INFO] [worker-6] crawled=290000 queue=16234704 skipped=169812
+2026-05-18 02:26:26,600 [INFO] [worker-6] crawled=290500 queue=16250859 skipped=170438
+2026-05-18 02:31:51,624 [INFO] [worker-16] crawled=291000 queue=16268628 skipped=171103
+2026-05-18 02:37:13,143 [INFO] [worker-10] crawled=291500 queue=16281693 skipped=171543
+2026-05-18 02:45:10,193 [INFO] [worker-15] crawled=292000 queue=16304347 skipped=171784
+2026-05-18 02:52:16,040 [INFO] [worker-17] crawled=292500 queue=16318139 skipped=172094
+2026-05-18 02:58:03,716 [INFO] [worker-2] crawled=293000 queue=16333028 skipped=172545
+2026-05-18 03:05:48,620 [INFO] [worker-18] crawled=293500 queue=16352491 skipped=173045
+2026-05-18 03:13:42,064 [INFO] [worker-13] crawled=294000 queue=16370112 skipped=173351
+2026-05-18 03:22:16,190 [INFO] [worker-4] crawled=294500 queue=16397373 skipped=173856
+2026-05-18 03:31:57,754 [INFO] [worker-1] crawled=295000 queue=16424737 skipped=174135
+2026-05-18 03:40:56,010 [INFO] [worker-12] crawled=295500 queue=16450093 skipped=174473
+2026-05-18 03:48:30,148 [INFO] [worker-8] crawled=296000 queue=16472374 skipped=174928
+2026-05-18 03:57:51,767 [INFO] [worker-6] crawled=296500 queue=16500113 skipped=175049
+2026-05-18 04:06:05,698 [INFO] [worker-6] crawled=297000 queue=16519130 skipped=175402
+2026-05-18 04:12:25,203 [INFO] [worker-13] crawled=297500 queue=16532105 skipped=175894
+2026-05-18 04:18:55,908 [INFO] [worker-2] crawled=298000 queue=16551786 skipped=176571
+2026-05-18 04:27:19,470 [INFO] [worker-14] crawled=298500 queue=16578848 skipped=177072
+2026-05-18 04:36:22,217 [INFO] [worker-13] crawled=299000 queue=16600821 skipped=177373
+2026-05-18 04:46:13,081 [INFO] [worker-6] crawled=299500 queue=16632763 skipped=178202
+2026-05-18 04:53:53,873 [INFO] [worker-0] crawled=300000 queue=16649665 skipped=178488
+2026-05-18 05:01:00,034 [INFO] [worker-13] crawled=300500 queue=16670114 skipped=178615
+2026-05-18 05:08:34,100 [INFO] [worker-4] crawled=301000 queue=16689668 skipped=178923
+2026-05-18 05:13:50,813 [INFO] [worker-3] crawled=301500 queue=16704738 skipped=179142
+2026-05-18 05:19:52,386 [INFO] [worker-19] crawled=302000 queue=16719621 skipped=179501
+2026-05-18 05:25:33,098 [INFO] [worker-17] crawled=302500 queue=16737349 skipped=179881
+2026-05-18 05:31:33,904 [INFO] [worker-15] crawled=303000 queue=16753468 skipped=180367
+2026-05-18 05:40:45,540 [INFO] [worker-6] crawled=303500 queue=16789775 skipped=180747
+2026-05-18 05:49:48,898 [INFO] [worker-15] crawled=304000 queue=16819888 skipped=181089
+2026-05-18 05:57:58,725 [INFO] [worker-2] crawled=304500 queue=16842281 skipped=181460
+2026-05-18 06:05:47,334 [INFO] [worker-19] crawled=305000 queue=16861681 skipped=181959
+2026-05-18 06:13:52,918 [INFO] [worker-11] crawled=305500 queue=16884326 skipped=182229
+2026-05-18 06:21:21,135 [INFO] [worker-8] crawled=306000 queue=16906537 skipped=182629
+2026-05-18 06:27:21,691 [INFO] [worker-16] crawled=306500 queue=16923193 skipped=183266
+2026-05-18 06:35:02,171 [INFO] [worker-1] crawled=307000 queue=16944286 skipped=183810
+2026-05-18 06:43:36,361 [INFO] [worker-5] crawled=307500 queue=16960999 skipped=183975
+2026-05-18 06:53:01,691 [INFO] [worker-6] crawled=308000 queue=16994181 skipped=184371
+2026-05-18 07:04:03,409 [INFO] [worker-10] crawled=308500 queue=17031137 skipped=184851
+2026-05-18 07:14:17,390 [INFO] [worker-7] crawled=309000 queue=17059603 skipped=185685
+2026-05-18 07:25:10,654 [INFO] [worker-12] crawled=309500 queue=17093964 skipped=186133
+2026-05-18 07:34:40,889 [INFO] [worker-0] crawled=310000 queue=17119257 skipped=186346
+2026-05-18 07:40:34,915 [INFO] [worker-10] crawled=310500 queue=17133232 skipped=186602
+2026-05-18 07:48:09,274 [INFO] [worker-18] crawled=311000 queue=17147864 skipped=186948
+2026-05-18 07:56:54,562 [INFO] [worker-2] crawled=311500 queue=17170623 skipped=187188
+2026-05-18 08:03:29,023 [INFO] [worker-15] crawled=312000 queue=17185031 skipped=187638
+2026-05-18 08:10:15,966 [INFO] [worker-18] crawled=312500 queue=17198765 skipped=188220
+2026-05-18 08:20:41,543 [INFO] [worker-16] crawled=313000 queue=17222619 skipped=188479
+2026-05-18 08:28:38,163 [INFO] [worker-18] crawled=313500 queue=17231215 skipped=188632
+2026-05-18 08:36:23,317 [INFO] [worker-17] crawled=314000 queue=17246987 skipped=189146
+2026-05-18 08:44:51,290 [INFO] [worker-19] crawled=314500 queue=17267383 skipped=189497
+2026-05-18 08:54:12,882 [INFO] [worker-13] crawled=315000 queue=17294082 skipped=189798
+2026-05-18 09:03:07,550 [INFO] [worker-18] crawled=315500 queue=17320612 skipped=190336
+2026-05-18 09:13:18,865 [INFO] [worker-13] crawled=316000 queue=17341638 skipped=190465
+2026-05-18 09:24:00,484 [INFO] [worker-11] crawled=316500 queue=17372151 skipped=190820
+2026-05-18 09:33:24,565 [INFO] [worker-19] crawled=317000 queue=17396967 skipped=191211
+2026-05-18 09:42:32,421 [INFO] [worker-18] crawled=317500 queue=17416605 skipped=191471
+2026-05-18 09:53:04,963 [INFO] [worker-0] crawled=318000 queue=17441193 skipped=191606
+2026-05-18 10:03:54,597 [INFO] [worker-9] crawled=318500 queue=17472708 skipped=191649
+2026-05-18 10:12:16,717 [INFO] [worker-3] crawled=319000 queue=17484281 skipped=191757
+2026-05-18 10:23:15,885 [INFO] [worker-13] crawled=319500 queue=17513015 skipped=191927
+2026-05-18 10:30:11,390 [INFO] [worker-7] crawled=320000 queue=17524688 skipped=192538
+2026-05-18 10:38:53,037 [INFO] [worker-3] crawled=320500 queue=17533197 skipped=192657
+2026-05-18 10:45:57,433 [INFO] [worker-18] crawled=321000 queue=17541559 skipped=192971
+2026-05-18 10:54:43,897 [INFO] [worker-4] crawled=321500 queue=17557809 skipped=193261
+2026-05-18 11:02:10,898 [INFO] [worker-15] crawled=322000 queue=17567814 skipped=193512
+2026-05-18 11:11:14,552 [INFO] [worker-14] crawled=322500 queue=17580406 skipped=193695
+2026-05-18 11:19:45,701 [INFO] [worker-15] crawled=323000 queue=17599834 skipped=194080
+2026-05-18 11:31:12,710 [INFO] [worker-5] crawled=323500 queue=17631394 skipped=194251
+2026-05-18 11:39:01,286 [INFO] [worker-1] crawled=324000 queue=17640626 skipped=194483
+2026-05-18 11:48:40,283 [INFO] [worker-12] crawled=324500 queue=17661218 skipped=194859
+2026-05-18 11:59:58,455 [INFO] [worker-8] crawled=325000 queue=17687915 skipped=195099
+2026-05-18 12:06:23,559 [INFO] [worker-17] crawled=325500 queue=17706295 skipped=195305
+2026-05-18 12:18:01,844 [INFO] [worker-16] crawled=326000 queue=17739278 skipped=195670
+2026-05-18 12:30:31,250 [INFO] [worker-14] crawled=326500 queue=17769913 skipped=196133
+2026-05-18 12:43:12,965 [INFO] [worker-9] crawled=327000 queue=17799903 skipped=196479
+2026-05-18 12:54:26,402 [INFO] [worker-1] crawled=327500 queue=17816283 skipped=196717
+2026-05-18 13:03:15,347 [INFO] [worker-7] crawled=328000 queue=17826625 skipped=196739
+2026-05-18 13:13:39,659 [INFO] [worker-3] crawled=328500 queue=17842677 skipped=196740
+2026-05-18 13:21:37,473 [INFO] [worker-7] crawled=329000 queue=17859409 skipped=196853
+2026-05-18 13:29:29,086 [INFO] [worker-3] crawled=329500 queue=17882959 skipped=197134
+2026-05-18 13:40:24,413 [INFO] [worker-9] crawled=330000 queue=17907885 skipped=197344
+2026-05-18 14:02:00,558 [INFO] [worker-1] crawled=330500 queue=17960004 skipped=197666
+2026-05-18 14:18:51,502 [INFO] [worker-17] crawled=331000 queue=18006021 skipped=197837
+2026-05-18 14:26:03,721 [INFO] [worker-4] crawled=331500 queue=18019744 skipped=198249
+2026-05-18 14:34:32,028 [INFO] [worker-12] crawled=332000 queue=18035839 skipped=198514
+2026-05-18 14:42:22,177 [INFO] [worker-0] crawled=332500 queue=18051421 skipped=198911
+2026-05-18 14:52:09,790 [INFO] [worker-11] crawled=333000 queue=18072595 skipped=199346
+2026-05-18 15:01:33,118 [INFO] [worker-19] crawled=333500 queue=18093211 skipped=199800
+2026-05-18 15:11:01,938 [INFO] [worker-11] crawled=334000 queue=18113184 skipped=200094
+2026-05-18 15:20:36,074 [INFO] [worker-5] crawled=334500 queue=18127872 skipped=200195
+2026-05-18 15:29:03,425 [INFO] [worker-12] crawled=335000 queue=18149337 skipped=201113
+2026-05-18 15:41:06,313 [INFO] [worker-19] crawled=335500 queue=18174991 skipped=201286
+2026-05-18 15:54:17,041 [INFO] [worker-0] crawled=336000 queue=18203728 skipped=201434
+2026-05-18 16:03:24,237 [INFO] [worker-4] crawled=336500 queue=18222306 skipped=201839
+2026-05-18 16:13:48,224 [INFO] [worker-11] crawled=337000 queue=18243962 skipped=202127
+2026-05-18 16:24:37,830 [INFO] [worker-5] crawled=337500 queue=18264185 skipped=202223
+2026-05-18 16:35:31,777 [INFO] [worker-15] crawled=338000 queue=18285181 skipped=202488
+2026-05-18 16:46:59,508 [INFO] [worker-13] crawled=338500 queue=18320493 skipped=202796
+2026-05-18 16:58:52,600 [INFO] [worker-18] crawled=339000 queue=18346875 skipped=203072
+2026-05-18 17:08:20,411 [INFO] [worker-12] crawled=339500 queue=18371767 skipped=203467
+2026-05-18 17:15:43,779 [INFO] [worker-19] crawled=340000 queue=18383280 skipped=203795
+2026-05-18 17:24:11,808 [INFO] [worker-18] crawled=340500 queue=18400236 skipped=204032
+2026-05-18 17:32:48,360 [INFO] [worker-2] crawled=341000 queue=18417334 skipped=204444
+2026-05-18 17:41:45,358 [INFO] [worker-13] crawled=341500 queue=18437470 skipped=204705
+2026-05-18 17:52:08,561 [INFO] [worker-6] crawled=342000 queue=18462793 skipped=205303
+2026-05-18 18:02:14,280 [INFO] [worker-18] crawled=342500 queue=18482792 skipped=205696
+2026-05-18 18:11:48,145 [INFO] [worker-4] crawled=343000 queue=18502223 skipped=205912
+2026-05-18 18:23:53,034 [INFO] [worker-16] crawled=343500 queue=18530133 skipped=206492
+2026-05-18 18:36:19,820 [INFO] [worker-4] crawled=344000 queue=18564150 skipped=206782
+2026-05-18 18:48:25,333 [INFO] [worker-18] crawled=344500 queue=18588452 skipped=206880
+2026-05-18 18:58:31,495 [INFO] [worker-12] crawled=345000 queue=18609166 skipped=207447
+2026-05-18 19:06:18,996 [INFO] [worker-4] crawled=345500 queue=18625147 skipped=207637
+2026-05-18 19:20:44,543 [INFO] [worker-18] crawled=346000 queue=18662175 skipped=207894
+2026-05-18 19:29:10,168 [INFO] [worker-2] crawled=346500 queue=18679126 skipped=208113
+2026-05-18 19:36:28,046 [INFO] [worker-14] crawled=347000 queue=18699465 skipped=208308
+2026-05-18 19:44:20,208 [INFO] [worker-3] crawled=347500 queue=18712170 skipped=208615
+2026-05-18 19:51:40,340 [INFO] [worker-13] crawled=348000 queue=18726998 skipped=208946
+2026-05-18 20:00:30,062 [INFO] [worker-9] crawled=348500 queue=18743125 skipped=209282
+2026-05-18 20:08:19,841 [INFO] [worker-18] crawled=349000 queue=18756551 skipped=209627
+2026-05-18 20:16:21,484 [INFO] [worker-16] crawled=349500 queue=18768538 skipped=209983
+2026-05-18 20:26:00,517 [INFO] [worker-6] crawled=350000 queue=18787318 skipped=210325
+2026-05-18 20:35:19,443 [INFO] [worker-0] crawled=350500 queue=18802423 skipped=211222
+2026-05-18 20:45:15,710 [INFO] [worker-1] crawled=351000 queue=18826758 skipped=211523
+2026-05-18 20:55:29,479 [INFO] [worker-18] crawled=351500 queue=18848730 skipped=211811
+2026-05-18 21:05:18,467 [INFO] [worker-16] crawled=352000 queue=18871632 skipped=212080
+2026-05-18 21:14:34,759 [INFO] [worker-6] crawled=352500 queue=18892559 skipped=212441
+2026-05-18 21:24:00,982 [INFO] [worker-14] crawled=353000 queue=18906968 skipped=212770
+2026-05-18 21:34:32,155 [INFO] [worker-4] crawled=353500 queue=18931781 skipped=213027
+2026-05-18 21:45:58,881 [INFO] [worker-7] crawled=354000 queue=18957752 skipped=213209
+2026-05-18 21:54:33,090 [INFO] [worker-7] crawled=354500 queue=18975530 skipped=213946
+2026-05-18 22:03:22,878 [INFO] [worker-15] crawled=355000 queue=18991174 skipped=214370
+2026-05-18 22:11:41,498 [INFO] [worker-4] crawled=355500 queue=19007795 skipped=214737
+2026-05-18 22:18:58,608 [INFO] [worker-1] crawled=356000 queue=19015850 skipped=214908
+2026-05-18 22:24:37,666 [INFO] [worker-9] crawled=356500 queue=19023519 skipped=215402
+2026-05-18 22:36:33,325 [INFO] [worker-0] crawled=357000 queue=19053096 skipped=215678
+2026-05-18 22:45:35,884 [INFO] [worker-11] crawled=357500 queue=19073809 skipped=216031
+2026-05-18 22:58:50,155 [INFO] [worker-8] crawled=358000 queue=19119084 skipped=216579
+2026-05-18 23:07:03,650 [INFO] [worker-0] crawled=358500 queue=19130733 skipped=216787
+2026-05-18 23:16:51,798 [INFO] [worker-2] crawled=359000 queue=19146451 skipped=217090
+2026-05-18 23:24:50,843 [INFO] [worker-3] crawled=359500 queue=19155116 skipped=217210
+2026-05-18 23:34:48,966 [INFO] [worker-1] crawled=360000 queue=19175041 skipped=217512
+2026-05-18 23:45:39,454 [INFO] [worker-5] crawled=360500 queue=19194609 skipped=218076
+2026-05-18 23:56:28,432 [INFO] [worker-0] crawled=361000 queue=19213503 skipped=218202
+2026-05-19 00:04:04,096 [INFO] [worker-5] crawled=361500 queue=19231082 skipped=218372
+2026-05-19 00:10:01,119 [INFO] [worker-2] crawled=362000 queue=19242486 skipped=218665
+2026-05-19 00:19:53,050 [INFO] [worker-16] crawled=362500 queue=19260844 skipped=218828
+2026-05-19 00:29:17,104 [INFO] [worker-17] crawled=363000 queue=19277577 skipped=219061
+2026-05-19 00:37:12,749 [INFO] [worker-4] crawled=363500 queue=19291363 skipped=219216
+2026-05-19 00:44:48,386 [INFO] [worker-3] crawled=364000 queue=19303211 skipped=219819
+2026-05-19 00:53:37,354 [INFO] [worker-6] crawled=364500 queue=19315507 skipped=220307
+2026-05-19 01:03:10,278 [INFO] [worker-13] crawled=365000 queue=19331149 skipped=221080
+2026-05-19 01:11:39,088 [INFO] [worker-8] crawled=365500 queue=19347785 skipped=221497
+2026-05-19 01:21:15,022 [INFO] [worker-9] crawled=366000 queue=19364762 skipped=221714
+2026-05-19 01:32:34,869 [INFO] [worker-10] crawled=366500 queue=19400996 skipped=222492
+2026-05-19 01:43:17,429 [INFO] [worker-1] crawled=367000 queue=19432285 skipped=222738
+2026-05-19 01:54:26,547 [INFO] [worker-0] crawled=367500 queue=19459464 skipped=223046
+2026-05-19 02:04:53,041 [INFO] [worker-9] crawled=368000 queue=19484473 skipped=223233
+2026-05-19 02:13:43,756 [INFO] [worker-0] crawled=368500 queue=19501093 skipped=223574
+2026-05-19 02:21:47,885 [INFO] [worker-13] crawled=369000 queue=19519560 skipped=223946
+2026-05-19 02:31:47,260 [INFO] [worker-11] crawled=369500 queue=19541616 skipped=224106
+2026-05-19 02:45:24,443 [INFO] [worker-7] crawled=370000 queue=19562507 skipped=224594
+2026-05-19 02:57:36,157 [INFO] [worker-6] crawled=370500 queue=19579665 skipped=224922
+2026-05-19 03:07:13,842 [INFO] [worker-5] crawled=371000 queue=19600099 skipped=225374
+2026-05-19 03:15:12,101 [INFO] [worker-16] crawled=371500 queue=19611353 skipped=225781
+2026-05-19 03:24:14,945 [INFO] [worker-15] crawled=372000 queue=19621541 skipped=226094
+2026-05-19 03:34:14,634 [INFO] [worker-0] crawled=372500 queue=19638526 skipped=226477
+2026-05-19 03:47:29,680 [INFO] [worker-7] crawled=373000 queue=19662640 skipped=226849
+2026-05-19 03:56:55,921 [INFO] [worker-16] crawled=373500 queue=19675826 skipped=227103
+2026-05-19 04:08:14,842 [INFO] [worker-7] crawled=374000 queue=19697323 skipped=227330
+2026-05-19 04:16:57,754 [INFO] [worker-7] crawled=374500 queue=19712712 skipped=227838
+2026-05-19 04:30:21,314 [INFO] [worker-18] crawled=375000 queue=19736690 skipped=228198
+2026-05-19 04:42:37,628 [INFO] [worker-10] crawled=375500 queue=19756759 skipped=228434
+2026-05-19 04:55:17,958 [INFO] [worker-7] crawled=376000 queue=19776373 skipped=228880
+2026-05-19 05:05:37,932 [INFO] [worker-3] crawled=376500 queue=19793548 skipped=229080
+2026-05-19 05:16:30,290 [INFO] [worker-13] crawled=377000 queue=19807672 skipped=229344
+2026-05-19 05:24:21,117 [INFO] [worker-7] crawled=377500 queue=19822371 skipped=229485
+2026-05-19 05:32:33,250 [INFO] [worker-19] crawled=378000 queue=19836196 skipped=229743
+2026-05-19 05:38:44,750 [INFO] [worker-14] crawled=378500 queue=19847962 skipped=230033
+2026-05-19 05:47:05,498 [INFO] [worker-10] crawled=379000 queue=19861657 skipped=230493
+2026-05-19 05:53:55,189 [INFO] [worker-14] crawled=379500 queue=19875142 skipped=230752
+2026-05-19 06:03:16,846 [INFO] [worker-15] crawled=380000 queue=19887936 skipped=231134
+2026-05-19 06:11:58,328 [INFO] [worker-1] crawled=380500 queue=19897958 skipped=231404
+2026-05-19 06:21:57,931 [INFO] [worker-18] crawled=381000 queue=19921800 skipped=231823
+2026-05-19 06:30:31,872 [INFO] [worker-15] crawled=381500 queue=19940690 skipped=232547
+2026-05-19 06:40:05,669 [INFO] [worker-2] crawled=382000 queue=19955466 skipped=232875
+2026-05-19 06:47:27,381 [INFO] [worker-16] crawled=382500 queue=19965590 skipped=233272
+2026-05-19 06:56:31,749 [INFO] [worker-2] crawled=383000 queue=19985164 skipped=234047
+2026-05-19 07:06:44,945 [INFO] [worker-3] crawled=383500 queue=20001004 skipped=234465
+2026-05-19 07:15:34,630 [INFO] [worker-10] crawled=384000 queue=20013626 skipped=234732
+2026-05-19 07:29:28,874 [INFO] [worker-11] crawled=384500 queue=20031504 skipped=235699
+2026-05-19 07:45:00,457 [INFO] [worker-6] crawled=385000 queue=20048782 skipped=236890
+2026-05-19 07:54:28,604 [INFO] [worker-16] crawled=385500 queue=20066137 skipped=237130
+2026-05-19 08:04:58,912 [INFO] [worker-16] crawled=386000 queue=20092056 skipped=237130
+2026-05-19 08:16:21,031 [INFO] [worker-13] crawled=386500 queue=20122610 skipped=237130
+2026-05-19 08:27:01,381 [INFO] [worker-9] crawled=387000 queue=20148899 skipped=237130
+2026-05-19 08:37:58,616 [INFO] [worker-12] crawled=387500 queue=20176938 skipped=237130
+2026-05-19 08:48:11,940 [INFO] [worker-3] crawled=388000 queue=20203450 skipped=237130
+2026-05-19 08:58:23,393 [INFO] [worker-16] crawled=388500 queue=20227897 skipped=237455
+2026-05-19 09:05:50,890 [INFO] [worker-13] crawled=389000 queue=20242793 skipped=237902
+2026-05-19 09:14:38,188 [INFO] [worker-7] crawled=389500 queue=20258143 skipped=238202
+2026-05-19 09:25:01,205 [INFO] [worker-18] crawled=390000 queue=20281440 skipped=238361
+2026-05-19 09:35:04,654 [INFO] [worker-16] crawled=390500 queue=20306965 skipped=239369
+2026-05-19 09:45:23,383 [INFO] [worker-0] crawled=391000 queue=20330402 skipped=239681
+2026-05-19 09:54:56,146 [INFO] [worker-3] crawled=391500 queue=20349530 skipped=239902
+2026-05-19 10:08:12,884 [INFO] [worker-13] crawled=392000 queue=20368818 skipped=240343
